@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidadania Digital: O Impacto das Deepfakes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>Cidadania Digital & IA</h1>
+            <button id="toggle-dark-mode" class="btn-mode">🌓 Alternar Modo</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção de Introdução -->
+        <section id="introducao">
+            <h2>O que são Deepfakes?</h2>
+            <p>Deepfakes são mídias digitais (vídeos, áudios ou imagens) manipuladas de forma profunda por Inteligência Artificial. Elas criam simulações hiper-realistas de pessoas dizendo ou fazendo coisas que nunca aconteceram, espalhando desinformação automatizada.</p>
+        </section>
+
+        <!-- Seção de Dicas -->
+        <section id="como-identificar">
+            <h2>Como Identificar Mídias Manipuladas</h2>
+            <p>Fique atento aos pequenos detalhes que a IA ainda tem dificuldade de replicar perfeitamente:</p>
+            <ul>
+                <li>Piscar de olhos não natural ou ausente.</li>
+                <li>Falhas na iluminação do rosto e sombras desalinhadas.</li>
+                <li>Movimentos estranhos nos cantos da boca ao falar.</li>
+                <li>Áudio com ruídos robóticos ou dessincronizado com os lábios.</li>
+            </ul>
+        </section>
+
+        <!-- Seção do Quiz Interativo -->
+        <section id="quiz-section">
+            <h2>Quiz Anti-Desinformação</h2>
+            <p>Teste suas habilidades para identificar notícias falsas e deepfakes!</p>
+            
+            <form id="quiz-form">
+                <div class="question">
+                    <p>1. Um vídeo bombástico de um político aparece na rede. Qual a primeira atitude correta?</p>
+                    <label>
+                        <input type="radio" name="q1" value="errado"> Compartilhar imediatamente com amigos.
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="certo"> Verificar em agências de checagem confiáveis.
+                    </label>
+                </div>
+
+                <div class="question">
+                    <p>2. O que caracteriza uma deepfake de áudio?</p>
+                    <label>
+                        <input type="radio" name="q2" value="certo"> Voz clonada por IA com tom robótico ou cortes abruptos.
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="errado"> Uma gravação antiga feita por um gravador comum.
+                    </label>
+                </div>
+
+                <button type="submit" id="btn-submit">Enviar Respostas</button>
+            </form>
+            <div id="quiz-result"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Projeto Cidadania Digital. Desenvolvido para Conscientização Comunitária.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
